@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+
+     <div class="game">
+        <div class="title">
+            <h2><span>X O </span>GAME</h2>
+        </div>
+
+        <div class="boxs">
+            <div onclick="game(this.id)" id="item-1" class="Square" style="border-left: none; border-top: none;"></div>
+            <div onclick="game(this.id)" id="item-2" class="Square" style="border-top: none;"></div>
+            <div onclick="game(this.id)" id="item-3" class="Square" style="border-top: none; border-right: none; "></div>
+            
+            <div onclick="game(this.id)" id="item-4" class="Square" style="border-left: none; "></div>
+            <div onclick="game(this.id)" id="item-5" class="Square"></div>
+            <div onclick="game(this.id)" id="item-6" class="Square" style="border-right: none;"></div>
+            
+            <div onclick="game(this.id)" id="item-7" class="Square" style="border-left: none; border-bottom: none;"></div>
+            <div onclick="game(this.id)" id="item-8" class="Square" style="border-bottom: none;"></div>
+            <div onclick="game(this.id)" id="item-9" class="Square" style="border-right: none; border-bottom: none;"></div>
+        </div>
+
+        <div class="btn" onclick="reset()"><button>reset</button></div>
+     </div>
+
+
+    <script src="main.js"></script>
+  </body>
+</html>

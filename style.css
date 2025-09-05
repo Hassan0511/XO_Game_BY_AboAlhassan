@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  text-align: center;
+}
+.game {
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(100, 83, 78);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.boxs {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  grid-template-rows: repeat(3, 90px);
+  color: rgb(212, 176, 167);
+}
+.Square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 98%;
+  height: 98%;
+  margin: auto;
+  font-size: 50px;
+  border: 4px solid black;
+  transition: all 0.3s;
+  scale: 0.9;
+}
+.Square:hover{
+    background-color: rgb(204, 169, 159);
+    color: rgb(100, 83, 78);
+ opacity: 0.9;
+ border-radius: 4px;
+}
+.title{
+    color: rgb(212, 176, 167);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.btn button{
+    width: 80px;
+    height: 30px;
+    margin-top: 30px;
+    border-radius: 8px;
+    border: none;
+    color: rgb(212, 176, 167);
+    font-size: 18px;
+    background-color: rgb(19, 15, 14);
+    box-shadow: 3px 3px 3px rgba(212, 176, 167, .1);
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.btn button:hover{
+        box-shadow: 3px 3px 3px rgba(146, 122, 116, 0.4);
+        scale: 1.1;
+}
+.btn button:active{
+    scale: 1;
+}
